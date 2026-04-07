@@ -1,0 +1,18 @@
+#uploadForm {
+    background-color: beige;
+    display: grid;
+    place-items: center;
+    min-height: 100vh;
+    background-image: linear-gradient(to right, Blue, orange);
+}
+
+#uploadForm button {
+    color: black;
+    border: 2px solid black;
+    border-radius: 4px;
+}
+
+#uploadForm input {
+    background-color: beige;
+    color: black;
+}
